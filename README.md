@@ -1,7 +1,7 @@
 # Simple Chat Protocol (SCP) – Chat Server and Client in C
 
 A command-line chat program written in C with TCP sockets. One server hosts up to 5 users, and each user runs the client.
-I designed my own application protocol for it (SCP) and wrote an RFC for it (`RFC_SCP_v3_YashPatel_1.pdf`).
+I designed my own application protocol for it (SCP) and wrote an RFC for it ([RFC_SCP_v3_YashPatel 1.pdf](RFC_SCP_v3_YashPatel%201.pdf)).
 
 Made for COIS 4310H Computer Networks at Trent University (Fall 2026).
 
@@ -34,7 +34,7 @@ bob sees:      [private] yash: Hello there!
 | `client.c` | The chat client |
 | `protocol.h` | Shared packet struct, verbs, limits and the checksum function |
 | `secret.txt` | Shared ROT shift (a number from 1 to 25) |
-| `RFC_SCP_v3_YashPatel_1.pdf` | The protocol document (packet format, verbs, checksum, cipher) |
+| [`RFC_SCP_v3_YashPatel 1.pdf`](RFC_SCP_v3_YashPatel%201.pdf) | The protocol document (packet format, verbs, checksum, cipher) |
 
 ## How to build and run (Linux)
 
